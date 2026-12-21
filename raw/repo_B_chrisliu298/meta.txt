@@ -1,0 +1,11 @@
+repo=chrisliu298/awesome-on-policy-distillation
+fetch_time_utc=2026-11-23T14:49:32Z
+url=https://raw.githubusercontent.com/chrisliu298/awesome-on-policy-distillation/main/README.md
+repo_url=https://github.com/chrisliu298/awesome-on-policy-distillation
+branch=main
+latest_commit_sha=564459669d99047ab24a1a49bdc0ab7e71badc80
+latest_commit_date=2026-10-06T07:59:13Z
+latest_commit_file=commit_main.json
+local_file=D:/codes/opd_survey/raw/repo_B_chrisliu298/README.md
+byte_count=243710
+line_count=1008

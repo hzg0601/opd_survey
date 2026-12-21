@@ -1,0 +1,9 @@
+Repository: thinkwee/AwesomeOPD
+Fetch time (UTC): 2026-11-23T14:44:57Z
+Branch: main
+Raw URL: https://raw.githubusercontent.com/thinkwee/AwesomeOPD/main/README.md
+Commit API URL: https://api.github.com/repos/thinkwee/AwesomeOPD/commits/main
+Latest commit SHA: 589a2b29c0dfca67d7cfe62220ec4bca982ee6c4
+Latest commit date (UTC): 2026-11-17T00:19:25Z
+Byte count: 556143
+Line count: 1406

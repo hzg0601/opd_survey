@@ -1,0 +1,28 @@
+repo=nick7nlp/Awesome-LLM-On-Policy-Distillation
+fetch_time_utc=2026-11-23T14:55:08Z
+url=https://raw.githubusercontent.com/nick7nlp/Awesome-LLM-On-Policy-Distillation/master/README.md
+repo_url=https://github.com/nick7nlp/Awesome-LLM-On-Policy-Distillation
+branch=master
+latest_commit_sha=0aa0d84184a3098dfe57da0b17c9476f7c44f114
+latest_commit_date=2026-10-13T09:10:57Z
+latest_commit_file=commit_master.json
+raw_base_url=https://raw.githubusercontent.com/nick7nlp/Awesome-LLM-On-Policy-Distillation/master/
+local_file=D:/codes/opd_survey/raw/repo_C_nick7nlp/README.md
+byte_count=188419
+line_count=1676
+
+=== fetched files (path bytes lines) ===
+README.md 188419 1676
+CHANGELOG.md 1952 37
+resources/catalog.json 469348 10389
+resources/loss-taxonomy.md 94903 350
+resources/method-comparison.md 10651 73
+resources/related-surveys.md 1080 17
+resources/reading-order.md 10559 71
+resources/key-equations.md 7419 125
+resources/benchmarks.md 9751 62
+resources/codebases.md 24768 144
+resources/chart-data.json 4293 199
+resources/news.json 2344 52
+
+notes=CHANGELOG.md lives at repo root (resources/CHANGELOG.md returns 404). resources/chart-data.json and resources/news.json also fetched from GitHub API listing.

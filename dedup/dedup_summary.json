@@ -1,0 +1,183 @@
+{
+  "input_counts": {
+    "A": 667,
+    "B": 800,
+    "C": 363
+  },
+  "total_input": 1830,
+  "unique_papers": 1118,
+  "with_arxiv": 1048,
+  "without_arxiv": 70,
+  "arxiv_coverage_pct": 93.74,
+  "in_survey_focus": 82,
+  "primary_category_counts": {
+    "agent_embodied_opd": 172,
+    "multimodal_opd": 156,
+    "self_distillation": 146,
+    "external_teacher_opd": 105,
+    "opd_rl_hybrid": 93,
+    "survey": 55,
+    "industrial_report": 52,
+    "objectives_update_rules": 52,
+    "framework_toolkit": 46,
+    "efficiency_systems": 37,
+    "other": 35,
+    "foundation": 33,
+    "adjacent_enabling": 29,
+    "speculative_decoding": 28,
+    "teacher_supervision": 27,
+    "mechanisms_failure_eval": 22,
+    "data_training_dynamics": 14,
+    "black_box_opd": 12,
+    "position": 4
+  },
+  "role_counts": {
+    "foundation": 33,
+    "core": 963,
+    "position": 4,
+    "other": 82,
+    "survey": 36
+  },
+  "cross_repo_overlap_counts": {
+    "A+B+C": 200,
+    "A+B": 192,
+    "B+C": 72,
+    "A+C": 27
+  },
+  "anchor_qa": [
+    {
+      "arxiv_id": "2306.08543",
+      "expected": "MiniLLM",
+      "rows": 1,
+      "title": "MiniLLM: On-Policy Distillation of Large Language Models",
+      "pass": true
+    },
+    {
+      "arxiv_id": "2306.13649",
+      "expected": "GKD",
+      "rows": 1,
+      "title": "GKD: On-Policy Distillation of Language Models — Learning from Self-Generated Mistakes",
+      "pass": true
+    },
+    {
+      "arxiv_id": "2402.03898",
+      "expected": "DistiLLM",
+      "rows": 1,
+      "title": "DistiLLM: Towards Streamlined Distillation for Large Language Models",
+      "pass": true
+    },
+    {
+      "arxiv_id": "2602.12125",
+      "expected": "ExOPD",
+      "rows": 1,
+      "title": "ExOPD: Learning beyond Teacher via Generalized On-Policy Distillation with Reward Extrapolation",
+      "pass": true
+    },
+    {
+      "arxiv_id": "2601.18734",
+      "expected": "OPSD",
+      "rows": 1,
+      "title": "OPSD: Self-Distilled Reasoner",
+      "pass": true
+    },
+    {
+      "arxiv_id": "2601.19897",
+      "expected": "SDFT",
+      "rows": 1,
+      "title": "SDFT: Self-Distillation Enables Continual Learning",
+      "pass": true
+    },
+    {
+      "arxiv_id": "2505.09388",
+      "expected": "Qwen3",
+      "rows": 1,
+      "title": "Qwen3 Technical Report",
+      "pass": true
+    }
+  ],
+  "anchors_pass": true,
+  "duplicate_arxiv_masters": [],
+  "short_name_collisions_not_merged": {
+    "msd": [
+      "2505.14260",
+      "2605.02971"
+    ],
+    "gad": [
+      "2511.10643",
+      "2601.18129"
+    ],
+    "cord": [
+      "2601.16547",
+      "2610.29965",
+      "2611.07959"
+    ],
+    "opsd": [
+      "2601.18734",
+      "2605.06188",
+      "2605.18141",
+      "2606.26091",
+      "2608.11898"
+    ],
+    "spot": [
+      "2603.01683",
+      "2608.04419"
+    ],
+    "kat-coder-v2": [
+      "2603.27703",
+      "2607.05471"
+    ],
+    "scope": [
+      "2604.10688",
+      "2610.38391"
+    ],
+    "copd": [
+      "2604.27083",
+      "2607.19046"
+    ],
+    "d-opsd": [
+      "2605.05204",
+      "2606.18195"
+    ],
+    "tad": [
+      "2605.09536",
+      "2610.33650"
+    ],
+    "mopd": [
+      "2605.12652",
+      "2606.30406"
+    ],
+    "cast": [
+      "2606.00172",
+      "2607.25308"
+    ],
+    "omniopd": [
+      "2606.01476",
+      "2611.02803"
+    ],
+    "reopd": [
+      "2607.04763",
+      "2608.11698"
+    ],
+    "rp-opsd": [
+      "2607.24447",
+      "2608.06347"
+    ],
+    "smopd": [
+      "2608.03092",
+      "2608.14647"
+    ],
+    "open-mopd": [
+      "2608.19098",
+      "2609.35347"
+    ],
+    "pivot": [
+      "2609.35303",
+      "2610.11167"
+    ]
+  },
+  "outputs": {
+    "csv": "D:\\codes\\opd_survey\\dedup\\dedup_master.csv",
+    "xlsx": "D:\\codes\\opd_survey\\dedup\\dedup_master.xlsx",
+    "report": "D:\\codes\\opd_survey\\dedup\\dedup_report.md"
+  }
+}

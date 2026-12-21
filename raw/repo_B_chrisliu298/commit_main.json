@@ -1,0 +1,100 @@
+{
+  "sha": "564459669d99047ab24a1a49bdc0ab7e71badc80",
+  "node_id": "C_kwDORt-UXdoAKDU2NDQ1OTY2OWQ5OTA0N2FiMjRhMWE0OWJkYzBhYjdlNzFiYWRjODA",
+  "commit": {
+    "author": {
+      "name": "chrisliu298",
+      "email": "cyliu298@proton.me",
+      "date": "2026-10-06T07:59:13Z"
+    },
+    "committer": {
+      "name": "chrisliu298",
+      "email": "cyliu298@proton.me",
+      "date": "2026-10-06T07:59:13Z"
+    },
+    "message": "Add 195 OPD papers across core, adjacent, and domain sections\n\nSurveys: eight analyses (off- vs on-policy distillation objectives,\nSFT/RLVR/OPD synergy, systematic distillation dynamics, divergence and\nstudent entropy, multi-teacher OPD gradients, OPD task-vector\ncomposability, RL vs SFT teachers, multi-teacher capability merging).\n\nCore: one scaling-laws foundations entry; 24 gap-bridging entries\n(multi-teacher routing and weighting, teacher preparation and co-training,\nteacher interventions, black-box adversarial OPD); 26 stability and\nobjective-design entries; 30 self-distillation entries; six context\ninternalization entries; 15 efficiency, systems, and privacy entries.\n\nAdjacent: three cross-tokenizer enablers; seven hybrid RL+KD entries.\n\nDomain: 26 agent entries; 19 multimodal entries; four speech and audio\nentries; 20 diffusion, flow, and generative-media entries; six embodied\nentries.\n\nTaxonomy tables updated for the core additions.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "tree": {
+      "sha": "0cac739a73d0f28817d74110d91cc61230568c15",
+      "url": "https://api.github.com/repos/chrisliu298/awesome-on-policy-distillation/git/trees/0cac739a73d0f28817d74110d91cc61230568c15"
+    },
+    "url": "https://api.github.com/repos/chrisliu298/awesome-on-policy-distillation/git/commits/564459669d99047ab24a1a49bdc0ab7e71badc80",
+    "comment_count": 0,
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "url": "https://api.github.com/repos/chrisliu298/awesome-on-policy-distillation/commits/564459669d99047ab24a1a49bdc0ab7e71badc80",
+  "html_url": "https://github.com/chrisliu298/awesome-on-policy-distillation/commit/564459669d99047ab24a1a49bdc0ab7e71badc80",
+  "comments_url": "https://api.github.com/repos/chrisliu298/awesome-on-policy-distillation/commits/564459669d99047ab24a1a49bdc0ab7e71badc80/comments",
+  "author": {
+    "login": "chrisliu298",
+    "id": 59010212,
+    "node_id": "MDQ6VXNlcjU5MDEwMjEy",
+    "avatar_url": "https://avatars.githubusercontent.com/u/59010212?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/chrisliu298",
+    "html_url": "https://github.com/chrisliu298",
+    "followers_url": "https://api.github.com/users/chrisliu298/followers",
+    "following_url": "https://api.github.com/users/chrisliu298/following{/other_user}",
+    "gists_url": "https://api.github.com/users/chrisliu298/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/chrisliu298/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/chrisliu298/subscriptions",
+    "organizations_url": "https://api.github.com/users/chrisliu298/orgs",
+    "repos_url": "https://api.github.com/users/chrisliu298/repos",
+    "events_url": "https://api.github.com/users/chrisliu298/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/chrisliu298/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "chrisliu298",
+    "id": 59010212,
+    "node_id": "MDQ6VXNlcjU5MDEwMjEy",
+    "avatar_url": "https://avatars.githubusercontent.com/u/59010212?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/chrisliu298",
+    "html_url": "https://github.com/chrisliu298",
+    "followers_url": "https://api.github.com/users/chrisliu298/followers",
+    "following_url": "https://api.github.com/users/chrisliu298/following{/other_user}",
+    "gists_url": "https://api.github.com/users/chrisliu298/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/chrisliu298/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/chrisliu298/subscriptions",
+    "organizations_url": "https://api.github.com/users/chrisliu298/orgs",
+    "repos_url": "https://api.github.com/users/chrisliu298/repos",
+    "events_url": "https://api.github.com/users/chrisliu298/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/chrisliu298/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "2eaddf62896a3078d4edee2deba6dfdde556d587",
+      "url": "https://api.github.com/repos/chrisliu298/awesome-on-policy-distillation/commits/2eaddf62896a3078d4edee2deba6dfdde556d587",
+      "html_url": "https://github.com/chrisliu298/awesome-on-policy-distillation/commit/2eaddf62896a3078d4edee2deba6dfdde556d587"
+    }
+  ],
+  "stats": {
+    "total": 225,
+    "additions": 210,
+    "deletions": 15
+  },
+  "files": [
+    {
+      "sha": "a0194a42d8696499d2bd276c04c3a03472474aeb",
+      "filename": "README.md",
+      "status": "modified",
+      "additions": 210,
+      "deletions": 15,
+      "changes": 225,
+      "blob_url": "https://github.com/chrisliu298/awesome-on-policy-distillation/blob/564459669d99047ab24a1a49bdc0ab7e71badc80/README.md",
+      "raw_url": "https://github.com/chrisliu298/awesome-on-policy-distillation/raw/564459669d99047ab24a1a49bdc0ab7e71badc80/README.md",
+      "contents_url": "https://api.github.com/repos/chrisliu298/awesome-on-policy-distillation/contents/README.md?ref=564459669d99047ab24a1a49bdc0ab7e71badc80"
+    }
+  ]
+}

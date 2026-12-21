@@ -1,0 +1,29 @@
+masters=1118 with_arxiv=1048
+abstracts cached=0 todo=1048
+abstract 50/1048
+abstract 100/1048
+abstract 150/1048
+abstract 200/1048
+abstract 250/1048
+abstract 300/1048
+abstract 350/1048
+abstract 400/1048
+abstract 450/1048
+abstract 500/1048
+abstract 550/1048
+abstract 600/1048
+abstract 650/1048
+abstract 700/1048
+abstract 750/1048
+abstract 800/1048
+abstract 850/1048
+abstract 900/1048
+abstract 950/1048
+abstract 1000/1048
+method targets=133 cached=0 todo=133
+method 25/133
+method 50/133
+method 75/133
+method 100/133
+method 125/133
+{"abstract_ok": 1048, "method_html": 97, "shard_sizes": [139, 140, 140, 140, 140, 140, 140, 139]}
